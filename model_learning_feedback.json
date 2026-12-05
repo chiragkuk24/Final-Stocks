@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04 19:21:16",
+  "updated_at": "2026-12-05 02:01:50",
   "total_evaluations_analyzed": 86,
   "overall_accuracy_pct": 54.7,
-  "overall_mae_close_pct": 4.52,
+  "overall_mae_close_pct": 4.55,
   "category_summary": {
     "Stock": {
       "count": 38,
@@ -31,10 +31,10 @@
     "Commodities": {
       "count": 8,
       "accuracy_pct": 75.0,
-      "mae_close_pct": 2.59,
-      "bias_close_pct": -0.05,
-      "mae_high_pct": 1.59,
-      "mae_low_pct": 0.58
+      "mae_close_pct": 2.96,
+      "bias_close_pct": -1.03,
+      "mae_high_pct": 1.38,
+      "mae_low_pct": 0.88
     }
   },
   "diagnostics": {
@@ -53,15 +53,15 @@
       "Variance Outlier in Futures setup 'BANKINDIA (DEC-2026 FUT)': Overestimated target by 9.93% (Actual \u20b9160.98 vs Predicted \u20b9178.72)."
     ],
     "how_to_minimize_variance": [
-      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 2.31% to compensate for mean market drift.",
-      "Calibrate High Target Volatility: High prediction variance averaged 2.45%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
-      "Tighten Low Support Bounds: Low prediction variance averaged 1.50%. Applying dynamic floor pivot weighting to anchor stop losses."
+      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 2.40% to compensate for mean market drift.",
+      "Calibrate High Target Volatility: High prediction variance averaged 2.43%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
+      "Tighten Low Support Bounds: Low prediction variance averaged 1.53%. Applying dynamic floor pivot weighting to anchor stop losses."
     ]
   },
   "bias_corrections": {
-    "overall_close_bias_pct": -2.313,
-    "overall_high_bias_pct": -1.674,
-    "overall_low_bias_pct": -0.497,
+    "overall_close_bias_pct": -2.404,
+    "overall_high_bias_pct": -1.736,
+    "overall_low_bias_pct": -0.568,
     "symbol_bias_offsets": {
       "ABCAPITAL": -3.702,
       "ABCAPITAL (DEC-2026 FUT)": -6.02,
@@ -82,14 +82,14 @@
       "CDSL (DEC-2026 FUT)": -3.72,
       "CIPLA": 5.056,
       "CIPLA (DEC-2026 FUT)": 2.849,
-      "Crude Oil (DEC-2026 FUT)": -0.38,
-      "Crude Oil Mini (DEC-2026 FUT)": -0.38,
+      "Crude Oil (DEC-2026 FUT)": -1.283,
+      "Crude Oil Mini (DEC-2026 FUT)": -1.283,
       "DELHIVERY": 0.1,
       "DELHIVERY (DEC-2026 FUT)": -2.917,
       "FORCEMOT": -3.63,
       "FORCEMOT (DEC-2026 FUT)": -6.8,
-      "Gold (DEC-2026 FUT)": 2.321,
-      "Gold Mini (DEC-2026 FUT)": 2.321,
+      "Gold (DEC-2026 FUT)": 1.844,
+      "Gold Mini (DEC-2026 FUT)": 1.844,
       "HCLTECH": -3.712,
       "HCLTECH (DEC-2026 FUT)": -6.628,
       "HDFCAMC": -3.146,
@@ -125,8 +125,8 @@
       "NAUKRI": -1.432,
       "NAUKRI (DEC-2026 FUT)": -4.196,
       "NIFTY 50": -0.196,
-      "Natural Gas (DEC-2026 FUT)": -4.901,
-      "Natural Gas Mini (DEC-2026 FUT)": -4.901,
+      "Natural Gas (DEC-2026 FUT)": -6.679,
+      "Natural Gas Mini (DEC-2026 FUT)": -6.679,
       "PERSISTENT": -1.451,
       "PERSISTENT (DEC-2026 FUT)": -4.663,
       "PGEL": -2.639,
@@ -139,8 +139,8 @@
       "SBIN (DEC-2026 FUT)": -6.36,
       "SUNPHARMA": -0.359,
       "SUNPHARMA (DEC-2026 FUT)": -2.658,
-      "Silver (DEC-2026 FUT)": 2.756,
-      "Silver Mini (DEC-2026 FUT)": 2.756,
+      "Silver (DEC-2026 FUT)": 2.015,
+      "Silver Mini (DEC-2026 FUT)": 2.015,
       "TATACONSUM": 8.406,
       "TATACONSUM (DEC-2026 FUT)": 5.429,
       "TCS": -8.723,
