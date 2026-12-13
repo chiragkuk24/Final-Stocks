@@ -8793,8 +8793,8 @@ window.DASHBOARD_DATA = {
     "scanned_at": "2026-12-13 01:48:59"
   },
   "validation": {
-    "validated_at": "13-Dec-2026 07:42:06 AM IST",
-    "pipeline_completed_ist": "13-Dec-2026 07:42:06 AM IST",
+    "validated_at": "13-Dec-2026 01:38:03 PM IST",
+    "pipeline_completed_ist": "13-Dec-2026 01:38:03 PM IST",
     "total_evaluated": 88,
     "target_hit_count": 60,
     "accuracy_pct": 71.8,
@@ -10448,42 +10448,42 @@ window.DASHBOARD_DATA = {
       {
         "Date": "2026-12-13",
         "Stock Name": "Silver (JAN-2027 FUT)",
-        "Actual Close": 147925.29,
+        "Actual Close": 149257.96,
         "Predicted Close": 148853.44,
-        "Variance (Close)": -928.15,
-        "Actual High": 148608.71,
+        "Variance (Close)": 404.52,
+        "Actual High": 152196.64,
         "Predicted High": 150632.96,
-        "Variance (High)": -2024.25,
-        "Actual Low": 144337.36,
+        "Variance (High)": 1563.68,
+        "Actual Low": 145259.97,
         "Predicted Low": 145801.72,
-        "Variance (Low)": -1464.36,
+        "Variance (Low)": -541.75,
         "Live_Signal": "\ud83d\udfe2 INTRADAY LONG BREAKOUT",
         "CMP": 148492.49,
         "Pred_Low": 145801.72,
         "Pred_High": 150632.96,
         "Pred_Close": 148853.44,
         "Accuracy_Status": "\ud83c\udfaf TARGET HIT",
-        "Error_Pct": 0.62
+        "Error_Pct": 0.27
       },
       {
         "Date": "2026-12-13",
         "Stock Name": "Silver Mini (JAN-2027 FUT)",
-        "Actual Close": 147925.29,
+        "Actual Close": 149257.96,
         "Predicted Close": 148853.44,
-        "Variance (Close)": -928.15,
-        "Actual High": 148608.71,
+        "Variance (Close)": 404.52,
+        "Actual High": 152196.64,
         "Predicted High": 150632.96,
-        "Variance (High)": -2024.25,
-        "Actual Low": 144337.36,
+        "Variance (High)": 1563.68,
+        "Actual Low": 145259.97,
         "Predicted Low": 145801.72,
-        "Variance (Low)": -1464.36,
+        "Variance (Low)": -541.75,
         "Live_Signal": "\ud83d\udfe2 INTRADAY LONG BREAKOUT",
         "CMP": 148492.49,
         "Pred_Low": 145801.72,
         "Pred_High": 150632.96,
         "Pred_Close": 148853.44,
         "Accuracy_Status": "\ud83c\udfaf TARGET HIT",
-        "Error_Pct": 0.62
+        "Error_Pct": 0.27
       },
       {
         "Date": "2026-12-13",
@@ -10568,7 +10568,7 @@ window.DASHBOARD_DATA = {
     ]
   },
   "learning_feedback": {
-    "updated_at": "2026-12-13 02:12:06",
+    "updated_at": "2026-12-13 08:08:03",
     "total_evaluations_analyzed": 88,
     "overall_accuracy_pct": 68.2,
     "overall_mae_close_pct": 3.13,
@@ -10600,10 +10600,10 @@ window.DASHBOARD_DATA = {
       "Commodities": {
         "count": 8,
         "accuracy_pct": 100.0,
-        "mae_close_pct": 0.79,
-        "bias_close_pct": -0.23,
-        "mae_high_pct": 1.64,
-        "mae_low_pct": 1.02
+        "mae_close_pct": 0.7,
+        "bias_close_pct": -0.01,
+        "mae_high_pct": 1.56,
+        "mae_low_pct": 0.87
       }
     },
     "diagnostics": {
@@ -10622,15 +10622,15 @@ window.DASHBOARD_DATA = {
         "Variance Outlier in Stock setup 'TCS': Underestimated target by 8.68% (Actual \u20b92646.6 vs Predicted \u20b92435.14)."
       ],
       "how_to_minimize_variance": [
-        "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 0.37% to compensate for mean market drift.",
-        "Calibrate High Target Volatility: High prediction variance averaged 1.46%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
-        "Tighten Low Support Bounds: Low prediction variance averaged 1.16%. Applying dynamic floor pivot weighting to anchor stop losses."
+        "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 0.35% to compensate for mean market drift.",
+        "Calibrate High Target Volatility: High prediction variance averaged 1.45%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
+        "Tighten Low Support Bounds: Low prediction variance averaged 1.15%. Applying dynamic floor pivot weighting to anchor stop losses."
       ]
     },
     "bias_corrections": {
-      "overall_close_bias_pct": -0.374,
-      "overall_high_bias_pct": -0.485,
-      "overall_low_bias_pct": -0.387,
+      "overall_close_bias_pct": -0.354,
+      "overall_high_bias_pct": -0.431,
+      "overall_low_bias_pct": -0.372,
       "symbol_bias_offsets": {
         "ABB": 0.617,
         "ABB (DEC-2026 FUT)": -1.641,
@@ -10710,8 +10710,8 @@ window.DASHBOARD_DATA = {
         "SOLARINDS (DEC-2026 FUT)": -5.138,
         "SUNPHARMA": -0.585,
         "SUNPHARMA (DEC-2026 FUT)": -2.704,
-        "Silver (JAN-2027 FUT)": -0.624,
-        "Silver Mini (JAN-2027 FUT)": -0.624,
+        "Silver (JAN-2027 FUT)": 0.272,
+        "Silver Mini (JAN-2027 FUT)": 0.272,
         "TATACONSUM": -9.123,
         "TATACONSUM (DEC-2026 FUT)": -11.378,
         "TCS": 8.684,

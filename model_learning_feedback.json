@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 02:12:06",
+  "updated_at": "2026-12-13 08:08:04",
   "total_evaluations_analyzed": 88,
   "overall_accuracy_pct": 68.2,
   "overall_mae_close_pct": 3.13,
@@ -31,10 +31,10 @@
     "Commodities": {
       "count": 8,
       "accuracy_pct": 100.0,
-      "mae_close_pct": 0.79,
-      "bias_close_pct": -0.23,
-      "mae_high_pct": 1.64,
-      "mae_low_pct": 1.02
+      "mae_close_pct": 0.7,
+      "bias_close_pct": -0.01,
+      "mae_high_pct": 1.56,
+      "mae_low_pct": 0.87
     }
   },
   "diagnostics": {
@@ -53,15 +53,15 @@
       "Variance Outlier in Stock setup 'TCS': Underestimated target by 8.68% (Actual \u20b92646.6 vs Predicted \u20b92435.14)."
     ],
     "how_to_minimize_variance": [
-      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 0.37% to compensate for mean market drift.",
-      "Calibrate High Target Volatility: High prediction variance averaged 1.46%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
-      "Tighten Low Support Bounds: Low prediction variance averaged 1.16%. Applying dynamic floor pivot weighting to anchor stop losses."
+      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 0.35% to compensate for mean market drift.",
+      "Calibrate High Target Volatility: High prediction variance averaged 1.45%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
+      "Tighten Low Support Bounds: Low prediction variance averaged 1.15%. Applying dynamic floor pivot weighting to anchor stop losses."
     ]
   },
   "bias_corrections": {
-    "overall_close_bias_pct": -0.374,
-    "overall_high_bias_pct": -0.485,
-    "overall_low_bias_pct": -0.387,
+    "overall_close_bias_pct": -0.354,
+    "overall_high_bias_pct": -0.431,
+    "overall_low_bias_pct": -0.372,
     "symbol_bias_offsets": {
       "ABB": 0.617,
       "ABB (DEC-2026 FUT)": -1.641,
@@ -141,8 +141,8 @@
       "SOLARINDS (DEC-2026 FUT)": -5.138,
       "SUNPHARMA": -0.585,
       "SUNPHARMA (DEC-2026 FUT)": -2.704,
-      "Silver (JAN-2027 FUT)": -0.624,
-      "Silver Mini (JAN-2027 FUT)": -0.624,
+      "Silver (JAN-2027 FUT)": 0.272,
+      "Silver Mini (JAN-2027 FUT)": 0.272,
       "TATACONSUM": -9.123,
       "TATACONSUM (DEC-2026 FUT)": -11.378,
       "TCS": 8.684,
