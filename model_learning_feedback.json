@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16 20:01:00",
+  "updated_at": "2026-12-17 01:01:18",
   "total_evaluations_analyzed": 64,
-  "overall_accuracy_pct": 71.9,
-  "overall_mae_close_pct": 3.68,
+  "overall_accuracy_pct": 68.8,
+  "overall_mae_close_pct": 3.62,
   "category_summary": {
     "Stock": {
       "count": 27,
@@ -30,19 +30,19 @@
     },
     "Commodities": {
       "count": 8,
-      "accuracy_pct": 100.0,
-      "mae_close_pct": 2.19,
-      "bias_close_pct": -2.11,
-      "mae_high_pct": 0.58,
-      "mae_low_pct": 0.36
+      "accuracy_pct": 75.0,
+      "mae_close_pct": 1.74,
+      "bias_close_pct": -1.62,
+      "mae_high_pct": 1.54,
+      "mae_low_pct": 2.32
     }
   },
   "diagnostics": {
     "what_went_right": [
       "High Directional Precision in Stock setup 'LT': Actual Close \u20b94261.0 landed within 0.13% variance of Predicted Close \u20b94255.66.",
-      "High Directional Precision in Commodities setup 'Crude Oil (DEC-2026 FUT)': Actual Close \u20b97241.04 landed within 0.16% variance of Predicted Close \u20b97229.62.",
-      "High Directional Precision in Commodities setup 'Crude Oil Mini (DEC-2026 FUT)': Actual Close \u20b97241.04 landed within 0.16% variance of Predicted Close \u20b97229.62.",
       "High Directional Precision in Futures setup 'SOLARINDS (DEC-2026 FUT)': Actual Close \u20b920100.0 landed within 0.23% variance of Predicted Close \u20b920053.39.",
+      "High Directional Precision in Commodities setup 'Crude Oil Mini (DEC-2026 FUT)': Actual Close \u20b97246.7 landed within 0.24% variance of Predicted Close \u20b97229.62.",
+      "High Directional Precision in Commodities setup 'Crude Oil (DEC-2026 FUT)': Actual Close \u20b97246.7 landed within 0.24% variance of Predicted Close \u20b97229.62.",
       "High Directional Precision in Futures setup 'DELHIVERY (DEC-2026 FUT)': Actual Close \u20b9477.0 landed within 0.25% variance of Predicted Close \u20b9475.82."
     ],
     "what_went_wrong": [
@@ -53,15 +53,15 @@
       "Variance Outlier in Stock setup 'TATACONSUM': Underestimated target by 7.65% (Actual \u20b91144.4 vs Predicted \u20b91063.1)."
     ],
     "how_to_minimize_variance": [
-      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 2.01% to compensate for mean market drift.",
-      "Calibrate High Target Volatility: High prediction variance averaged 1.85%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
-      "Tighten Low Support Bounds: Low prediction variance averaged 2.03%. Applying dynamic floor pivot weighting to anchor stop losses."
+      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 1.95% to compensate for mean market drift.",
+      "Calibrate High Target Volatility: High prediction variance averaged 1.97%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
+      "Tighten Low Support Bounds: Low prediction variance averaged 2.27%. Applying dynamic floor pivot weighting to anchor stop losses."
     ]
   },
   "bias_corrections": {
-    "overall_close_bias_pct": -2.01,
-    "overall_high_bias_pct": -0.926,
-    "overall_low_bias_pct": 1.666,
+    "overall_close_bias_pct": -1.949,
+    "overall_high_bias_pct": -1.029,
+    "overall_low_bias_pct": 1.932,
     "symbol_bias_offsets": {
       "ABB": -1.303,
       "ABB (DEC-2026 FUT)": -3.386,
@@ -76,14 +76,14 @@
       "BLUESTARCO (DEC-2026 FUT)": -6.527,
       "BSE": -12.519,
       "BSE (DEC-2026 FUT)": -15.36,
-      "Crude Oil (DEC-2026 FUT)": 0.158,
-      "Crude Oil Mini (DEC-2026 FUT)": 0.158,
+      "Crude Oil (DEC-2026 FUT)": 0.236,
+      "Crude Oil Mini (DEC-2026 FUT)": 0.236,
       "DELHIVERY": 2.649,
       "DELHIVERY (DEC-2026 FUT)": 0.248,
       "FORCEMOT": 5.875,
       "FORCEMOT (DEC-2026 FUT)": 1.64,
-      "Gold (JAN-2027 FUT)": -2.056,
-      "Gold Mini (JAN-2027 FUT)": -2.056,
+      "Gold (JAN-2027 FUT)": -1.622,
+      "Gold Mini (JAN-2027 FUT)": -1.627,
       "HCLTECH": 1.322,
       "HCLTECH (DEC-2026 FUT)": -2.562,
       "HDFCAMC": -3.586,
@@ -113,16 +113,16 @@
       "MPHASIS": 2.748,
       "MPHASIS (DEC-2026 FUT)": -1.123,
       "NIFTY 50": 0.911,
-      "Natural Gas (DEC-2026 FUT)": -4.099,
-      "Natural Gas Mini (DEC-2026 FUT)": -4.099,
+      "Natural Gas (DEC-2026 FUT)": -3.372,
+      "Natural Gas Mini (DEC-2026 FUT)": -3.372,
       "PERSISTENT": 1.535,
       "PERSISTENT (DEC-2026 FUT)": -1.322,
       "RBLBANK": 2.43,
       "RBLBANK (DEC-2026 FUT)": -0.663,
       "SOLARINDS": 3.421,
       "SOLARINDS (DEC-2026 FUT)": 0.232,
-      "Silver (JAN-2027 FUT)": -2.463,
-      "Silver Mini (JAN-2027 FUT)": -2.463,
+      "Silver (JAN-2027 FUT)": -1.736,
+      "Silver Mini (JAN-2027 FUT)": -1.736,
       "TATACONSUM": 7.647,
       "TATACONSUM (DEC-2026 FUT)": 5.203,
       "TCS": -6.531,
