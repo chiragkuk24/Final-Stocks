@@ -7288,8 +7288,8 @@ window.DASHBOARD_DATA = {
     "scanned_at": "2026-12-19 15:23:21"
   },
   "validation": {
-    "validated_at": "19-Dec-2026 09:04:28 PM IST",
-    "pipeline_completed_ist": "19-Dec-2026 09:04:28 PM IST",
+    "validated_at": "20-Dec-2026 04:00:06 AM IST",
+    "pipeline_completed_ist": "20-Dec-2026 04:00:06 AM IST",
     "total_evaluated": 68,
     "target_hit_count": 52,
     "accuracy_pct": 82.8,
@@ -8663,7 +8663,7 @@ window.DASHBOARD_DATA = {
     ]
   },
   "learning_feedback": {
-    "updated_at": "2026-12-19 15:34:28",
+    "updated_at": "2026-12-19 22:30:06",
     "total_evaluations_analyzed": 68,
     "overall_accuracy_pct": 76.5,
     "overall_mae_close_pct": 3.3,
