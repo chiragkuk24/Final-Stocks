@@ -4223,8 +4223,8 @@
     "scanned_at": "2026-12-25 17:03:37"
   },
   "validation": {
-    "validated_at": "25-Dec-2026 10:50:22 PM IST",
-    "pipeline_completed_ist": "25-Dec-2026 10:50:22 PM IST",
+    "validated_at": "26-Dec-2026 05:02:57 AM IST",
+    "pipeline_completed_ist": "26-Dec-2026 05:02:57 AM IST",
     "total_evaluated": 38,
     "target_hit_count": 24,
     "accuracy_pct": 85.7,
@@ -4998,7 +4998,7 @@
     ]
   },
   "learning_feedback": {
-    "updated_at": "2026-12-25 17:20:22",
+    "updated_at": "2026-12-25 23:32:57",
     "total_evaluations_analyzed": 38,
     "overall_accuracy_pct": 63.2,
     "overall_mae_close_pct": 4.13,
