@@ -1,108 +1,108 @@
 {
-  "updated_at": "2026-12-28 21:00:27",
+  "updated_at": "2026-12-29 02:36:07",
   "total_evaluations_analyzed": 40,
-  "overall_accuracy_pct": 70.0,
-  "overall_mae_close_pct": 4.63,
+  "overall_accuracy_pct": 67.5,
+  "overall_mae_close_pct": 4.47,
   "category_summary": {
     "Stock": {
       "count": 15,
       "accuracy_pct": 100.0,
-      "mae_close_pct": 4.45,
-      "bias_close_pct": -2.02,
-      "mae_high_pct": 2.91,
-      "mae_low_pct": 0.83
+      "mae_close_pct": 4.32,
+      "bias_close_pct": -1.57,
+      "mae_high_pct": 3.17,
+      "mae_low_pct": 0.56
     },
     "Index": {
       "count": 2,
       "accuracy_pct": 100.0,
-      "mae_close_pct": 0.15,
-      "bias_close_pct": -0.15,
-      "mae_high_pct": 0.34,
-      "mae_low_pct": 0.16
+      "mae_close_pct": 0.39,
+      "bias_close_pct": 0.39,
+      "mae_high_pct": 0.01,
+      "mae_low_pct": 0.2
     },
     "Futures": {
       "count": 15,
-      "accuracy_pct": 46.7,
-      "mae_close_pct": 5.29,
-      "bias_close_pct": -4.2,
-      "mae_high_pct": 1.76,
-      "mae_low_pct": 1.13
+      "accuracy_pct": 40.0,
+      "mae_close_pct": 5.16,
+      "bias_close_pct": -3.76,
+      "mae_high_pct": 2.12,
+      "mae_low_pct": 0.99
     },
     "Commodities": {
       "count": 8,
       "accuracy_pct": 50.0,
-      "mae_close_pct": 4.86,
-      "bias_close_pct": -4.86,
-      "mae_high_pct": 1.0,
-      "mae_low_pct": 2.03
+      "mae_close_pct": 4.47,
+      "bias_close_pct": -4.47,
+      "mae_high_pct": 3.71,
+      "mae_low_pct": 2.0
     }
   },
   "diagnostics": {
     "what_went_right": [
-      "High Directional Precision in Index setup 'NIFTY 50': Actual Close \u20b925280.4 landed within 0.07% variance of Predicted Close \u20b925297.4.",
-      "High Directional Precision in Index setup 'BANK NIFTY': Actual Close \u20b962977.1 landed within 0.24% variance of Predicted Close \u20b963126.95.",
       "High Directional Precision in Futures setup 'HINDPETRO (DEC-2026 FUT)': Actual Close \u20b9393.2 landed within 0.25% variance of Predicted Close \u20b9394.2.",
+      "High Directional Precision in Stock setup 'IOC': Actual Close \u20b9146.98 landed within 0.26% variance of Predicted Close \u20b9147.37.",
       "High Directional Precision in Stock setup 'ABB': Actual Close \u20b97570.0 landed within 0.37% variance of Predicted Close \u20b97597.79.",
-      "High Directional Precision in Stock setup 'IOC': Actual Close \u20b9146.69 landed within 0.46% variance of Predicted Close \u20b9147.37."
+      "High Directional Precision in Index setup 'NIFTY 50': Actual Close \u20b925390.65 landed within 0.37% variance of Predicted Close \u20b925297.4.",
+      "High Directional Precision in Index setup 'BANK NIFTY': Actual Close \u20b963391.75 landed within 0.42% variance of Predicted Close \u20b963126.95."
     ],
     "what_went_wrong": [
-      "Variance Outlier in Futures setup 'BSE (DEC-2026 FUT)': Overestimated target by 24.41% (Actual \u20b94251.0 vs Predicted \u20b95623.41).",
+      "Variance Outlier in Futures setup 'BSE (DEC-2026 FUT)': Overestimated target by 24.91% (Actual \u20b94222.5 vs Predicted \u20b95623.41).",
       "Variance Outlier in Commodities setup 'Natural Gas (JAN-2027 FUT)': Overestimated target by 10.14% (Actual \u20b9257.07 vs Predicted \u20b9286.07).",
       "Variance Outlier in Commodities setup 'Natural Gas Mini (JAN-2027 FUT)': Overestimated target by 10.14% (Actual \u20b9257.07 vs Predicted \u20b9286.07).",
-      "Variance Outlier in Futures setup 'BHEL (DEC-2026 FUT)': Overestimated target by 7.07% (Actual \u20b9451.6 vs Predicted \u20b9485.97).",
-      "Variance Outlier in Futures setup 'BIOCON (DEC-2026 FUT)': Overestimated target by 6.54% (Actual \u20b9418.9 vs Predicted \u20b9448.23)."
+      "Variance Outlier in Futures setup 'BHEL (DEC-2026 FUT)': Overestimated target by 6.70% (Actual \u20b9453.4 vs Predicted \u20b9485.97).",
+      "Variance Outlier in Futures setup 'BANKBARODA (DEC-2026 FUT)': Overestimated target by 5.97% (Actual \u20b9294.5 vs Predicted \u20b9313.19)."
     ],
     "how_to_minimize_variance": [
-      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 3.31% to compensate for mean market drift.",
-      "Calibrate High Target Volatility: High prediction variance averaged 1.97%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
-      "Tighten Low Support Bounds: Low prediction variance averaged 1.15%. Applying dynamic floor pivot weighting to anchor stop losses."
+      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 2.87% to compensate for mean market drift.",
+      "Calibrate High Target Volatility: High prediction variance averaged 2.72%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
+      "Tighten Low Support Bounds: Low prediction variance averaged 0.99%. Applying dynamic floor pivot weighting to anchor stop losses."
     ]
   },
   "bias_corrections": {
-    "overall_close_bias_pct": -3.312,
-    "overall_high_bias_pct": -1.812,
-    "overall_low_bias_pct": 0.399,
+    "overall_close_bias_pct": -2.874,
+    "overall_high_bias_pct": -2.674,
+    "overall_low_bias_pct": 0.356,
     "symbol_bias_offsets": {
       "ABB": -0.366,
       "ABB (DEC-2026 FUT)": -2.336,
-      "BANK NIFTY": -0.237,
+      "BANK NIFTY": 0.419,
       "BANKBARODA": -3.322,
       "BANKBARODA (DEC-2026 FUT)": -5.968,
-      "BHEL": -4.798,
-      "BHEL (DEC-2026 FUT)": -7.072,
-      "BIOCON": -4.306,
-      "BIOCON (DEC-2026 FUT)": -6.544,
-      "BSE": -22.163,
-      "BSE (DEC-2026 FUT)": -24.405,
-      "Crude Oil (JAN-2027 FUT)": -4.537,
-      "Crude Oil Mini (JAN-2027 FUT)": -4.537,
-      "FORTIS": -3.679,
-      "FORTIS (DEC-2026 FUT)": -5.64,
-      "Gold (JAN-2027 FUT)": -2.21,
-      "Gold Mini (JAN-2027 FUT)": -2.213,
-      "HDFCBANK": -2.76,
-      "HDFCBANK (DEC-2026 FUT)": -4.055,
+      "BHEL": -4.419,
+      "BHEL (DEC-2026 FUT)": -6.702,
+      "BIOCON": -1.77,
+      "BIOCON (DEC-2026 FUT)": -4.067,
+      "BSE": -22.685,
+      "BSE (DEC-2026 FUT)": -24.912,
+      "Crude Oil (JAN-2027 FUT)": -3.906,
+      "Crude Oil Mini (JAN-2027 FUT)": -3.906,
+      "FORTIS": -2.576,
+      "FORTIS (DEC-2026 FUT)": -4.559,
+      "Gold (JAN-2027 FUT)": -1.887,
+      "Gold Mini (JAN-2027 FUT)": -1.898,
+      "HDFCBANK": -3.014,
+      "HDFCBANK (DEC-2026 FUT)": -4.306,
       "HINDPETRO": 1.618,
       "HINDPETRO (DEC-2026 FUT)": -0.254,
       "INDUSINDBK": 4.309,
       "INDUSINDBK (DEC-2026 FUT)": 1.466,
-      "IOC": -0.461,
-      "IOC (DEC-2026 FUT)": -2.109,
+      "IOC": -0.265,
+      "IOC (DEC-2026 FUT)": -1.915,
       "KFINTECH": -1.901,
       "KFINTECH (DEC-2026 FUT)": -4.744,
       "LT": -3.027,
       "LT (DEC-2026 FUT)": -4.361,
-      "MAXHEALTH": 4.228,
-      "MAXHEALTH (DEC-2026 FUT)": 1.669,
-      "NIFTY 50": -0.067,
+      "MAXHEALTH": 6.627,
+      "MAXHEALTH (DEC-2026 FUT)": 4.008,
+      "NIFTY 50": 0.369,
       "Natural Gas (JAN-2027 FUT)": -10.137,
       "Natural Gas Mini (JAN-2027 FUT)": -10.137,
-      "PIDILITIND": -1.738,
-      "PIDILITIND (DEC-2026 FUT)": -3.688,
+      "PIDILITIND": -0.856,
+      "PIDILITIND (DEC-2026 FUT)": -2.823,
       "RBLBANK": 8.113,
       "RBLBANK (DEC-2026 FUT)": 5.006,
-      "Silver (JAN-2027 FUT)": -2.566,
-      "Silver Mini (JAN-2027 FUT)": -2.566
+      "Silver (JAN-2027 FUT)": -1.94,
+      "Silver Mini (JAN-2027 FUT)": -1.94
     }
   }
 }
