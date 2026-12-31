@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-30 17:54:45",
+  "updated_at": "2026-12-31 00:37:12",
   "total_evaluations_analyzed": 32,
-  "overall_accuracy_pct": 81.2,
-  "overall_mae_close_pct": 2.67,
+  "overall_accuracy_pct": 71.9,
+  "overall_mae_close_pct": 3.41,
   "category_summary": {
     "Stock": {
       "count": 11,
-      "accuracy_pct": 90.9,
-      "mae_close_pct": 2.53,
-      "bias_close_pct": 0.7,
-      "mae_high_pct": 1.67,
-      "mae_low_pct": 1.6
+      "accuracy_pct": 81.8,
+      "mae_close_pct": 3.56,
+      "bias_close_pct": 0.28,
+      "mae_high_pct": 2.58,
+      "mae_low_pct": 1.87
     },
     "Index": {
       "count": 2,
       "accuracy_pct": 100.0,
-      "mae_close_pct": 0.0,
-      "bias_close_pct": 0.0,
-      "mae_high_pct": 0.36,
-      "mae_low_pct": 0.37
+      "mae_close_pct": 0.55,
+      "bias_close_pct": 0.55,
+      "mae_high_pct": 0.35,
+      "mae_low_pct": 0.71
     },
     "Futures": {
       "count": 11,
-      "accuracy_pct": 54.5,
-      "mae_close_pct": 3.04,
-      "bias_close_pct": -1.43,
-      "mae_high_pct": 1.6,
-      "mae_low_pct": 0.86
+      "accuracy_pct": 36.4,
+      "mae_close_pct": 4.05,
+      "bias_close_pct": -1.84,
+      "mae_high_pct": 2.69,
+      "mae_low_pct": 1.48
     },
     "Commodities": {
       "count": 8,
@@ -39,62 +39,62 @@
   },
   "diagnostics": {
     "what_went_right": [
-      "High Directional Precision in Index setup 'NIFTY 50': Actual Close \u20b925078.65 landed within 0.00% variance of Predicted Close \u20b925078.65.",
-      "High Directional Precision in Index setup 'BANK NIFTY': Actual Close \u20b962653.45 landed within 0.00% variance of Predicted Close \u20b962653.45.",
-      "High Directional Precision in Stock setup 'KFINTECH': Actual Close \u20b91000.2 landed within 0.19% variance of Predicted Close \u20b91002.09.",
-      "High Directional Precision in Futures setup 'HINDPETRO (DEC-2026 FUT)': Actual Close \u20b9394.95 landed within 0.31% variance of Predicted Close \u20b9393.73.",
-      "High Directional Precision in Stock setup 'IOC': Actual Close \u20b9146.57 landed within 0.43% variance of Predicted Close \u20b9147.21."
+      "High Directional Precision in Futures setup 'HINDPETRO (DEC-2026 FUT)': Actual Close \u20b9394.4 landed within 0.17% variance of Predicted Close \u20b9393.73.",
+      "High Directional Precision in Index setup 'BANK NIFTY': Actual Close \u20b962849.75 landed within 0.31% variance of Predicted Close \u20b962653.45.",
+      "High Directional Precision in Index setup 'NIFTY 50': Actual Close \u20b925274.85 landed within 0.78% variance of Predicted Close \u20b925078.65.",
+      "High Directional Precision in Stock setup 'FORTIS': Actual Close \u20b9920.95 landed within 0.93% variance of Predicted Close \u20b9929.58.",
+      "High Directional Precision in Stock setup 'KFINTECH': Actual Close \u20b9991.0 landed within 1.11% variance of Predicted Close \u20b91002.09."
     ],
     "what_went_wrong": [
-      "Variance Outlier in Futures setup 'BANKBARODA (DEC-2026 FUT)': Overestimated target by 7.39% (Actual \u20b9293.85 vs Predicted \u20b9317.31).",
-      "Variance Outlier in Stock setup 'BANKBARODA': Overestimated target by 5.00% (Actual \u20b9293.85 vs Predicted \u20b9309.33).",
-      "Variance Outlier in Futures setup 'FORTIS (DEC-2026 FUT)': Overestimated target by 4.40% (Actual \u20b9908.55 vs Predicted \u20b9950.41).",
-      "Variance Outlier in Futures setup 'TRENT (DEC-2026 FUT)': Overestimated target by 3.44% (Actual \u20b93309.5 vs Predicted \u20b93427.53).",
-      "Variance Outlier in Futures setup 'BAJFINANCE (DEC-2026 FUT)': Overestimated target by 2.91% (Actual \u20b91115.4 vs Predicted \u20b91148.81)."
+      "Variance Outlier in Futures setup 'BANKBARODA (DEC-2026 FUT)': Overestimated target by 8.45% (Actual \u20b9290.5 vs Predicted \u20b9317.31).",
+      "Variance Outlier in Stock setup 'BANKBARODA': Overestimated target by 6.09% (Actual \u20b9290.5 vs Predicted \u20b9309.33).",
+      "Variance Outlier in Futures setup 'BAJFINANCE (DEC-2026 FUT)': Overestimated target by 5.09% (Actual \u20b91090.3 vs Predicted \u20b91148.81).",
+      "Variance Outlier in Futures setup 'TRENT (DEC-2026 FUT)': Overestimated target by 4.77% (Actual \u20b93264.0 vs Predicted \u20b93427.53).",
+      "Variance Outlier in Futures setup 'INDUSINDBK (DEC-2026 FUT)': Overestimated target by 3.84% (Actual \u20b9988.0 vs Predicted \u20b91027.41)."
     ],
     "how_to_minimize_variance": [
-      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 1.01% to compensate for mean market drift.",
-      "Calibrate High Target Volatility: High prediction variance averaged 1.15%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
-      "Tighten Low Support Bounds: Low prediction variance averaged 0.87%. Applying dynamic floor pivot weighting to anchor stop losses."
+      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 1.26% to compensate for mean market drift.",
+      "Calibrate High Target Volatility: High prediction variance averaged 1.84%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
+      "Tighten Low Support Bounds: Low prediction variance averaged 1.20%. Applying dynamic floor pivot weighting to anchor stop losses."
     ]
   },
   "bias_corrections": {
-    "overall_close_bias_pct": -1.01,
-    "overall_high_bias_pct": -0.81,
-    "overall_low_bias_pct": -0.111,
+    "overall_close_bias_pct": -1.26,
+    "overall_high_bias_pct": -1.56,
+    "overall_low_bias_pct": 0.137,
     "symbol_bias_offsets": {
-      "ABB": 0.873,
-      "ABB (DEC-2026 FUT)": -1.17,
-      "BAJFINANCE": -0.94,
-      "BAJFINANCE (DEC-2026 FUT)": -2.908,
-      "BANK NIFTY": 0.0,
-      "BANKBARODA": -5.004,
-      "BANKBARODA (DEC-2026 FUT)": -7.393,
+      "ABB": 3.754,
+      "ABB (DEC-2026 FUT)": 1.653,
+      "BAJFINANCE": -3.169,
+      "BAJFINANCE (DEC-2026 FUT)": -5.093,
+      "BANK NIFTY": 0.313,
+      "BANKBARODA": -6.087,
+      "BANKBARODA (DEC-2026 FUT)": -8.449,
       "Crude Oil (JAN-2027 FUT)": -2.512,
       "Crude Oil Mini (JAN-2027 FUT)": -2.512,
-      "FORTIS": -2.262,
-      "FORTIS (DEC-2026 FUT)": -4.404,
+      "FORTIS": -0.928,
+      "FORTIS (DEC-2026 FUT)": -3.1,
       "Gold (JAN-2027 FUT)": -1.912,
       "Gold Mini (JAN-2027 FUT)": -1.912,
-      "HINDPETRO": 1.789,
-      "HINDPETRO (DEC-2026 FUT)": 0.31,
-      "INDUSINDBK": 1.217,
-      "INDUSINDBK (DEC-2026 FUT)": -0.721,
-      "IOC": -0.435,
-      "IOC (DEC-2026 FUT)": -1.604,
-      "KFINTECH": -0.189,
-      "KFINTECH (DEC-2026 FUT)": -2.9,
-      "MAXHEALTH": 5.532,
-      "MAXHEALTH (DEC-2026 FUT)": 2.969,
-      "NIFTY 50": 0.0,
+      "HINDPETRO": 1.647,
+      "HINDPETRO (DEC-2026 FUT)": 0.17,
+      "INDUSINDBK": -1.959,
+      "INDUSINDBK (DEC-2026 FUT)": -3.836,
+      "IOC": -2.181,
+      "IOC (DEC-2026 FUT)": -3.33,
+      "KFINTECH": -1.107,
+      "KFINTECH (DEC-2026 FUT)": -3.793,
+      "MAXHEALTH": 6.183,
+      "MAXHEALTH (DEC-2026 FUT)": 3.605,
+      "NIFTY 50": 0.782,
       "Natural Gas (JAN-2027 FUT)": -4.827,
       "Natural Gas Mini (JAN-2027 FUT)": -4.827,
-      "RBLBANK": 8.364,
-      "RBLBANK (DEC-2026 FUT)": 5.574,
+      "RBLBANK": 9.559,
+      "RBLBANK (DEC-2026 FUT)": 6.738,
       "Silver (JAN-2027 FUT)": -2.902,
       "Silver Mini (JAN-2027 FUT)": -2.902,
-      "TRENT": -1.271,
-      "TRENT (DEC-2026 FUT)": -3.444
+      "TRENT": -2.628,
+      "TRENT (DEC-2026 FUT)": -4.771
     }
   }
 }
