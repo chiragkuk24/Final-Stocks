@@ -1,32 +1,32 @@
 {
-  "updated_at": "2027-01-01 18:25:43",
+  "updated_at": "2027-01-02 00:55:33",
   "total_evaluations_analyzed": 38,
   "overall_accuracy_pct": 76.3,
-  "overall_mae_close_pct": 2.71,
+  "overall_mae_close_pct": 2.91,
   "category_summary": {
     "Stock": {
       "count": 14,
-      "accuracy_pct": 85.7,
-      "mae_close_pct": 3.29,
-      "bias_close_pct": 1.45,
-      "mae_high_pct": 1.73,
-      "mae_low_pct": 1.82
+      "accuracy_pct": 78.6,
+      "mae_close_pct": 3.67,
+      "bias_close_pct": 1.87,
+      "mae_high_pct": 2.09,
+      "mae_low_pct": 1.22
     },
     "Index": {
       "count": 2,
       "accuracy_pct": 100.0,
-      "mae_close_pct": 0.0,
-      "bias_close_pct": 0.0,
-      "mae_high_pct": 0.12,
-      "mae_low_pct": 0.12
+      "mae_close_pct": 0.16,
+      "bias_close_pct": 0.16,
+      "mae_high_pct": 0.21,
+      "mae_low_pct": 0.42
     },
     "Futures": {
       "count": 14,
-      "accuracy_pct": 50.0,
-      "mae_close_pct": 3.58,
-      "bias_close_pct": -1.35,
-      "mae_high_pct": 2.06,
-      "mae_low_pct": 1.44
+      "accuracy_pct": 57.1,
+      "mae_close_pct": 3.74,
+      "bias_close_pct": -0.94,
+      "mae_high_pct": 2.42,
+      "mae_low_pct": 0.8
     },
     "Commodities": {
       "count": 8,
@@ -39,68 +39,68 @@
   },
   "diagnostics": {
     "what_went_right": [
-      "High Directional Precision in Index setup 'NIFTY 50': Actual Close \u20b925275.5 landed within 0.00% variance of Predicted Close \u20b925275.5.",
-      "High Directional Precision in Index setup 'BANK NIFTY': Actual Close \u20b962838.0 landed within 0.00% variance of Predicted Close \u20b962838.0.",
-      "High Directional Precision in Commodities setup 'Crude Oil (JAN-2027 FUT)': Actual Close \u20b97588.21 landed within 0.45% variance of Predicted Close \u20b97622.81.",
-      "High Directional Precision in Commodities setup 'Crude Oil Mini (JAN-2027 FUT)': Actual Close \u20b97588.21 landed within 0.45% variance of Predicted Close \u20b97622.81.",
-      "High Directional Precision in Stock setup 'HDFCAMC': Actual Close \u20b92677.0 landed within 0.51% variance of Predicted Close \u20b92663.42."
+      "High Directional Precision in Stock setup 'IOC': Actual Close \u20b9147.3 landed within 0.08% variance of Predicted Close \u20b9147.18.",
+      "High Directional Precision in Index setup 'NIFTY 50': Actual Close \u20b925309.9 landed within 0.14% variance of Predicted Close \u20b925275.5.",
+      "High Directional Precision in Index setup 'BANK NIFTY': Actual Close \u20b962959.55 landed within 0.19% variance of Predicted Close \u20b962838.0.",
+      "High Directional Precision in Futures setup 'BSE (JAN-2027 FUT)': Actual Close \u20b94149.9 landed within 0.37% variance of Predicted Close \u20b94134.78.",
+      "High Directional Precision in Commodities setup 'Crude Oil (JAN-2027 FUT)': Actual Close \u20b97588.21 landed within 0.45% variance of Predicted Close \u20b97622.81."
     ],
     "what_went_wrong": [
-      "Variance Outlier in Stock setup 'MAXHEALTH': Underestimated target by 7.50% (Actual \u20b91100.0 vs Predicted \u20b91023.22).",
-      "Variance Outlier in Futures setup 'BAJFINANCE (JAN-2027 FUT)': Overestimated target by 6.67% (Actual \u20b91102.0 vs Predicted \u20b91180.77).",
-      "Variance Outlier in Futures setup 'INDUSINDBK (JAN-2027 FUT)': Overestimated target by 6.11% (Actual \u20b91004.5 vs Predicted \u20b91069.83).",
-      "Variance Outlier in Futures setup 'KFINTECH (JAN-2027 FUT)': Overestimated target by 4.73% (Actual \u20b9999.0 vs Predicted \u20b91048.63).",
-      "Variance Outlier in Stock setup 'LODHA': Underestimated target by 3.59% (Actual \u20b91245.0 vs Predicted \u20b91201.89)."
+      "Variance Outlier in Stock setup 'MAXHEALTH': Underestimated target by 9.05% (Actual \u20b91115.8 vs Predicted \u20b91023.22).",
+      "Variance Outlier in Stock setup 'LODHA': Underestimated target by 6.50% (Actual \u20b91280.0 vs Predicted \u20b91201.89).",
+      "Variance Outlier in Futures setup 'BAJFINANCE (JAN-2027 FUT)': Overestimated target by 6.49% (Actual \u20b91104.1 vs Predicted \u20b91180.77).",
+      "Variance Outlier in Futures setup 'INDUSINDBK (JAN-2027 FUT)': Overestimated target by 5.75% (Actual \u20b91008.3 vs Predicted \u20b91069.83).",
+      "Variance Outlier in Futures setup 'KFINTECH (JAN-2027 FUT)': Overestimated target by 5.11% (Actual \u20b9995.0 vs Predicted \u20b91048.63)."
     ],
     "how_to_minimize_variance": [
-      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by 0.07% to compensate for mean market drift.",
-      "Calibrate High Target Volatility: High prediction variance averaged 1.40%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
-      "Tighten Low Support Bounds: Low prediction variance averaged 1.21%. Applying dynamic floor pivot weighting to anchor stop losses."
+      "Apply Market-Wide Bias Offset Correction: Adjust future predictions by -0.25% to compensate for mean market drift.",
+      "Calibrate High Target Volatility: High prediction variance averaged 1.67%. Applying 0.85x ATR volatility shrinkage factor on gap-up setups.",
+      "Tighten Low Support Bounds: Low prediction variance averaged 0.77%. Applying dynamic floor pivot weighting to anchor stop losses."
     ]
   },
   "bias_corrections": {
-    "overall_close_bias_pct": -0.069,
-    "overall_high_bias_pct": -0.676,
-    "overall_low_bias_pct": 1.069,
+    "overall_close_bias_pct": 0.247,
+    "overall_high_bias_pct": -0.947,
+    "overall_low_bias_pct": 0.114,
     "symbol_bias_offsets": {
-      "ABB": 6.243,
-      "ABB (JAN-2027 FUT)": 3.738,
-      "BAJFINANCE": -4.201,
-      "BAJFINANCE (JAN-2027 FUT)": -6.671,
-      "BANK NIFTY": 0.0,
-      "BSE": 4.722,
-      "BSE (JAN-2027 FUT)": 0.852,
+      "ABB": 7.573,
+      "ABB (JAN-2027 FUT)": 5.038,
+      "BAJFINANCE": -4.019,
+      "BAJFINANCE (JAN-2027 FUT)": -6.493,
+      "BANK NIFTY": 0.193,
+      "BSE": 4.217,
+      "BSE (JAN-2027 FUT)": 0.366,
       "Crude Oil (JAN-2027 FUT)": -0.454,
       "Crude Oil Mini (JAN-2027 FUT)": -0.454,
-      "FORTIS": -0.742,
-      "FORTIS (JAN-2027 FUT)": -3.585,
+      "FORTIS": -1.063,
+      "FORTIS (JAN-2027 FUT)": -3.897,
       "Gold (JAN-2027 FUT)": 0.699,
       "Gold Mini (JAN-2027 FUT)": 0.699,
-      "HDFCAMC": 0.51,
-      "HDFCAMC (JAN-2027 FUT)": -2.119,
-      "INDUSINDBK": -3.084,
-      "INDUSINDBK (JAN-2027 FUT)": -6.107,
-      "IOC": -1.678,
-      "IOC (JAN-2027 FUT)": -3.398,
-      "KFINTECH": -1.621,
-      "KFINTECH (JAN-2027 FUT)": -4.733,
-      "LODHA": 3.587,
-      "LODHA (JAN-2027 FUT)": -0.598,
-      "LT": -0.965,
-      "LT (JAN-2027 FUT)": -2.728,
-      "M&M": 0.986,
-      "M&M (JAN-2027 FUT)": -1.343,
-      "MAXHEALTH": 7.504,
-      "MAXHEALTH (JAN-2027 FUT)": 4.44,
-      "NIFTY 50": 0.0,
+      "HDFCAMC": 0.859,
+      "HDFCAMC (JAN-2027 FUT)": -1.779,
+      "INDUSINDBK": -2.717,
+      "INDUSINDBK (JAN-2027 FUT)": -5.751,
+      "IOC": 0.082,
+      "IOC (JAN-2027 FUT)": -1.669,
+      "KFINTECH": -2.015,
+      "KFINTECH (JAN-2027 FUT)": -5.114,
+      "LODHA": 6.499,
+      "LODHA (JAN-2027 FUT)": 2.196,
+      "LT": -0.811,
+      "LT (JAN-2027 FUT)": -2.577,
+      "M&M": 1.364,
+      "M&M (JAN-2027 FUT)": -0.973,
+      "MAXHEALTH": 9.048,
+      "MAXHEALTH (JAN-2027 FUT)": 5.94,
+      "NIFTY 50": 0.136,
       "Natural Gas (JAN-2027 FUT)": -1.693,
       "Natural Gas Mini (JAN-2027 FUT)": -1.693,
-      "RBLBANK": 9.668,
-      "RBLBANK (JAN-2027 FUT)": 6.545,
+      "RBLBANK": 9.134,
+      "RBLBANK (JAN-2027 FUT)": 6.026,
       "Silver (JAN-2027 FUT)": -0.536,
       "Silver Mini (JAN-2027 FUT)": -0.536,
-      "TRENT": -0.613,
-      "TRENT (JAN-2027 FUT)": -3.249
+      "TRENT": -1.919,
+      "TRENT (JAN-2027 FUT)": -4.521
     }
   }
 }
